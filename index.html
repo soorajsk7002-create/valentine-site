@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Valentine Gaduloo 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div class="slide active" id="slide1">
+  <img src="images/slide1.png" class="bg">
+
+  <div class="button-container">
+    <button class="cute-btn" onclick="goToSlide(2)">Yes 💖</button>
+    <button class="cute-btn" onclick="goToSlide(2)">Yes Yes 😤💕</button>
+  </div>
+</div>
+
+<div class="slide" id="slide2">
+  <img src="images/slide2.png" class="bg">
+
+  <div class="button-container">
+    <button class="cute-btn" onclick="goToSlide(3)">Next 💌</button>
+  </div>
+</div>
+
+<div class="slide" id="slide3">
+  <img src="images/slide3.png" class="bg">
+
+  <div class="button-container">
+    <button class="cute-btn" onclick="celebrate()">Agreed 💍💖</button>
+  </div>
+
+
+<audio id="yesSound" src="sounds/pop.mp3"></audio>
+<audio id="shinchanSound" src="sounds/shinchan.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
